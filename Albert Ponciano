@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>De Flow Criminales</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: black;
+      color: white;
+      text-align: center;
+    }
+    h1 {
+      color: red;
+    }
+    button {
+      padding: 10px;
+      background: red;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>De Flow Criminales 🔥</h1>
+  <p>La calle hecha estilo</p>
+
+  <button onclick="alert('Próximamente disponible')">
+    Ver tienda
+  </button>
+
+</body>
+</html>
